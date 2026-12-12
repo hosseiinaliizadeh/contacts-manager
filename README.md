@@ -168,16 +168,16 @@ Use synthetic sample data; do not show personal information. / از اطلاعا
 ![Login screen / صفحه ورود](docs/media/login.png)
 -->
 
-<!--
+
 ### Contact list with sample entries / فهرست مخاطبین با اطلاعات ساختگی
 
 ![Contact list with sample entries / فهرست مخاطبین با اطلاعات ساختگی](docs/media/contacts.png)
--->
 
-<!--
+
+
 ### Adding and removing a contact / افزودن و حذف مخاطب
 
 ![Adding and removing a contact / افزودن و حذف مخاطب](docs/media/demo.gif)
--->
+
 
 [English](#english) · [فارسی](#persian) · [Screenshots & Demo / تصاویر و نمونه اجرا](#media)
